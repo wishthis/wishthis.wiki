@@ -4,4 +4,4 @@ This wiki will guide you through usage of wishthis.  Links found are to wiki hel
 
 ### Getting Started
 
-1. [Register](Register) an account.
+1. [Register](https://github.com/wishthis/wishthis/wiki/Register) an account.
