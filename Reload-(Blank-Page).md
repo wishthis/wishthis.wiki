@@ -1,6 +1,6 @@
 ## Reload Page
 
-Sometimes when you view a wishthis list that has been shared with you, it doesn’t show the items and there is a button that says “request more wishes”.  Don’t click it:
+Sometimes when you view a wishthis list that has been shared with you, it doesn’t show the items and there is a button that says “Request more wishes”.  Don’t click it:
 
 ![List Not Showing](https://github.com/wishthis/wishthis/blob/develop/wiki/Reload/images/01-ListNotShowing.png)
 
