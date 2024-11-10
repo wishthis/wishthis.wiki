@@ -8,7 +8,7 @@ This wiki will guide you through usage of wishthis.  Links found are to wiki hel
 
 ### Login
 
-2. [Login](https://github.com/wishthis/wishthis/wiki/Login) to your new account.
+2. [Login](https://github.com/wishthis/wishthis/wiki/Login) to your account.
 
 ### Create A New List
 
