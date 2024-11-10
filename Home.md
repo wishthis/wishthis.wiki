@@ -15,6 +15,7 @@ This wiki will guide you through usage of wishthis.  Links found are to wiki hel
 ### Add Items To Your List
 
 ### Share Your List
+5. [Share](https://github.com/wishthis/wishthis/wiki/Share-List) your list with others.
 
 ### Logout
 6. [Logout](https://github.com/wishthis/wishthis/wiki/Logout) of your account.
