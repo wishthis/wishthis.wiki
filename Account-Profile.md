@@ -1,4 +1,4 @@
-## Account Profile
+## Managing Settings and Account
 
 To access the account profile, use the Account menu dropdown and select "Profile" as seen here:
 ![Profile](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctProfile/images/01-MenuProfile.png)
