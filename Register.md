@@ -9,17 +9,17 @@ There are two methods available on the wishthis home page.
 
 The first is a button labeled "Register" in the "Make a wish" section:
 
-![Register Button from Make A Wish](1-HomeRegisterButton.png)
+![Register Button from Make A Wish](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctRegister/images/01-HomeRegisterButton.png)
 
 
 The second is a menu option labeled "Register" at the top of the page on the right side:
 
-![Register Button from Top Menu](1-MenuRegisterButton.png) 
+![Register Button from Top Menu](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctRegister/images/01-MenuRegisterButton.png) 
  
  
 The third is accessed from the wishthis Login page.  On the login page, under the credentials, there is a "Register" link to the right of the "Login" button:
 
-![Register Button from Login](2-LoginRegisterButton.png) 
+![Register Button from Login](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctRegister/images/02-LoginRegisterButton.png) 
  
  
 ### Registration Form
@@ -34,6 +34,8 @@ Once you've entered the information, click the "Register" button.
 
 The form can be seen here:
 
-![Registration Form](3-RegisterForm.png)
+![Registration Form](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctRegister/images/03-RegisterForm.png)
 
+Once registration is complete, a confirmation is displayed and you can login:
 
+![Registered](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctRegister/images/04-Registered.png)
