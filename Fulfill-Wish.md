@@ -1,4 +1,4 @@
-### Fulfill Wish
+### Fulfill Wish (for someone)
 
 So you received a shared list from a wise person using wishthis to manage their wishes, and not sure what to do.  This help page will guide you through the process of fulfilling a wish.  It is super easy!
 
@@ -22,7 +22,7 @@ Once you have purchased an item, go back to the wishthis wish list and mark it f
 
 ![Fullfill](https://github.com/wishthis/wishthis/blob/develop/wiki/WishFullfill/images/05-Fullfill.png)
 
-### Owner View
+### Fulfill Wish (as receiver/list owner)
 
 When the wish list owner is looking at items, they can’t see if it has been fulfilled, and it remains on the list.  The only thing the list owner can do is “Mark as fulfilled” once they receive the item as a gift:
 
