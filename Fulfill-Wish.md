@@ -2,7 +2,9 @@
 
 So you received a shared list from a wise person using wishthis to manage their wishes, and not sure what to do.  This help page will guide you through the process of fulfilling a wish.  It is super easy!
 
-Open the list from the shared link you were given.  You will see all the items on the list that have not been fulfilled by other people.  Don't worry, the owner/receiver can't see what has been fulfilled.  Below is sample of what an wish list looks like:
+Open the list from the shared link you were given.  You will see all the items on the list that have not been fulfilled by other people.  Don't worry, the owner/receiver can't see what has been fulfilled.  If you don't see any items on the list, don't immediately click the "Request more wishes" button, instead [reload](https://github.com/wishthis/wishthis/wiki/Reload-(Blank-Page)) the page.
+
+Below is sample of what an wish list looks like:
 
 ![Wishes](https://github.com/wishthis/wishthis/blob/develop/wiki/WishFullfill/images/01-Items.png)
 
