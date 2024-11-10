@@ -1,5 +1,7 @@
 ## Managing Settings and Account
 
+Account profile allows you to manage various preferences related to your account, including your password, and settings related to wishthis usage.  It also allows you to delete your account.
+
 To access the account profile, use the Account menu dropdown and select "Profile" as seen here:
 ![Profile](https://github.com/wishthis/wishthis/blob/develop/wiki/AcctProfile/images/01-MenuProfile.png)
 
