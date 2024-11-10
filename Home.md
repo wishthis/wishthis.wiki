@@ -5,3 +5,18 @@ This wiki will guide you through usage of wishthis.  Links found are to wiki hel
 ### Getting Started
 
 1. [Register](https://github.com/wishthis/wishthis/wiki/Register) an account.
+
+### Login
+
+2. [Login](https://github.com/wishthis/wishthis/wiki/Login) to your new account.
+
+### Create A New List
+
+### Add Items To Your List
+
+### Share Your List
+
+### Logout
+6. [Logout](https://github.com/wishthis/wishthis/wiki/Logout) of your account.
+
+
