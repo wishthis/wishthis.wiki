@@ -1,4 +1,4 @@
-### Fulfill Wish (as visitor / for someone)
+### Fulfill Wish (as visitor / giver to someone)
 
 So you received a shared wish list from a wise person using wishthis to manage their wishes, and you're not sure what to do next.  This help page will guide you through the process of fulfilling a wish for the lucky wish list owner.  It is super easy!
 
