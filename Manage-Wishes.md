@@ -72,6 +72,8 @@ Now the items tile should have an image on it, like so:
 
 ![Wish Tile w/Image](https://github.com/wishthis/wishthis/blob/develop/wiki/WishAdd/images/16-ImageTile.png)
 
+Note: You can also use the edit process to update the wish items title or priority.
+
 
 ## Delete Wish
 
