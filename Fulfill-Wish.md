@@ -1,10 +1,12 @@
-### Fulfill Wish (for someone)
+### Fulfill Wish (as visitor/for someone)
 
-So you received a shared list from a wise person using wishthis to manage their wishes, and not sure what to do.  This help page will guide you through the process of fulfilling a wish.  It is super easy!
+So you received a shared wish list from a wise person using wishthis to manage their wishes, and you're not sure what to do next.  This help page will guide you through the process of fulfilling a wish for the lucky wish list owner.  It is super easy!
 
-Open the list from the shared link you were given.  You will see all the items on the list that have not been fulfilled by other people.  Don't worry, the owner/receiver can't see what has been fulfilled.  If you don't see any items on the list, don't immediately click the "Request more wishes" button, instead [reload](https://github.com/wishthis/wishthis/wiki/Reload-(Blank-Page)) the page.
+Open the wish list from the shared link you were given.  You will see all the items on the wish list that have not been fulfilled by other people.  Don't worry, the owner of the list (recipient) can't see what has been fulfilled.  
 
-Below is sample of what an wish list looks like:
+Note: If you don't see any items on the wish list, don't immediately click the "Request more wishes" button, instead [reload](https://github.com/wishthis/wishthis/wiki/Reload-(Blank-Page)) the page.  If you still don't see any items on the wish list, go ahead and click the "Request more wishes button".
+
+Below is sample of what a wish list looks like:
 
 ![Wishes](https://github.com/wishthis/wishthis/blob/develop/wiki/WishFullfill/images/01-Items.png)
 
@@ -24,7 +26,7 @@ Once you have purchased an item, go back to the wishthis wish list and mark it f
 
 ![Fullfill](https://github.com/wishthis/wishthis/blob/develop/wiki/WishFullfill/images/05-Fullfill.png)
 
-### Fulfill Wish (as receiver/list owner)
+### Fulfill Wish (as recipient/wish list owner)
 
 When the wish list owner is looking at items, they can’t see if it has been fulfilled, and it remains on the list.  The only thing the list owner can do is “Mark as fulfilled” once they receive the item as a gift:
 
