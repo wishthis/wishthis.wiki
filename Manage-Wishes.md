@@ -1,6 +1,6 @@
 ## Add Wish
 
-Once you login, your on the Home page.  In the "Make a wish" section, there is the "My lists" button which can be used to select a list.  To the right of that a button which will take you to your default list (or only list).  Use either to select a list to manage wishes for.  If the list you want to manage isnt shown on the right, use the "My lists" button to pick the list you want:
+Once you login, your on the Home page.  In the "Make a wish" section, there is the "My lists" button which can be used to select a list.  To the right of that is a button which will take you to your default list (or only list).  Use either to select a list to manage wishes for.  If the list you want to manage isnt shown on the right, use the "My lists" button to pick the list you want:
 
 ![Home (Make a wish)](https://github.com/wishthis/wishthis/blob/develop/wiki/WishAdd/images/01-Home.png)
 
