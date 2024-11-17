@@ -23,3 +23,5 @@ This wiki will guide you through usage of wishthis.  Links found are to wiki hel
 6. [Logout](https://github.com/wishthis/wishthis/wiki/Logout) of your account.
 
 
+## Link to wishthis.online
+[wishthis.online](https://wishthis.online)
