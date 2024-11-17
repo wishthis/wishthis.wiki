@@ -14,8 +14,8 @@ This wiki will guide you through usage of wishthis.  Links found are to wiki hel
 
 3. [Create](https://github.com/wishthis/wishthis/wiki/Manage-Lists) a new wish list.
 
-### Add Items To Your List
-4. [Add Wishes](https://github.com/wishthis/wishthis/wiki/Manage-Wishes) to your new wish list.
+### Add Wishes To Your List
+4. [Add wishes](https://github.com/wishthis/wishthis/wiki/Manage-Wishes) to your new wish list.
 
 ### Share Your List
 5. [Share](https://github.com/wishthis/wishthis/wiki/Share-List) your list with others.
